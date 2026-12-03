@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "durationSeconds": 300,
   "voiceId": "0X63EirRQmRS0K8fLhOQ",
   "narrator": "derek",
-  "title": "Among the Trees",
-  "topic": "Shinrin yoku",
+  "title": "Room Left Over",
+  "topic": "Yutori",
   "tradition": "Japanese inspired practice",
   "cues": [
     {
       "start": 8,
-      "end": 18.635,
-      "text": "This is the Daily Karma. Today’s practice is shinrin yoku: among the trees. Find a supported position. Let your eyes close, or rest gently on the painting."
+      "end": 19.935,
+      "text": "This is the Daily Karma. Today’s practice is yutori: room left over. Find a supported position. Let your eyes close, or rest gently on the painting."
     },
     {
       "start": 32,
-      "end": 41.706,
-      "text": "Feel where your body meets the chair or floor. Soften your hands. Give gravity permission to carry a little more of your weight."
+      "end": 41.613,
+      "text": "Settle into a position that can support both ease and alertness. Relax the muscles around your eyes and let the day become quieter."
     },
     {
       "start": 58,
-      "end": 66.731,
+      "end": 66.499,
       "text": "Follow the next inhale from its beginning, then the exhale to its end. Let the breath be natural, unforced, and entirely enough."
     },
     {
       "start": 84,
-      "end": 96.028,
-      "text": "Shinrin yoku is not a walk with a destination. It is letting the senses take in a place without turning any of it into a task. Nothing is covered or achieved."
+      "end": 98.675,
+      "text": "Yutori is margin kept on purpose: the time, space or energy you deliberately do not spend. Not what is left over at the end, but what you set aside first."
     },
     {
       "start": 111,
-      "end": 122.471,
-      "text": "Standing among tall trees with the light coming down in pieces. Bark, damp earth, movement somewhere in the branches. You are not studying it; you are in it."
+      "end": 122.889,
+      "text": "A train timetable built with slack in it. The slack looks like waste until one train runs late, and then it is the only reason the day does not fall over."
     },
     {
       "start": 140,
-      "end": 151.796,
+      "end": 150.867,
       "text": "Notice what your body is doing with these words. Soften around the eyes, the hands, and the belly. Keep only the effort needed to stay present."
     },
     {
       "start": 168,
-      "end": 178.031,
-      "text": "Let one sense lead for a moment. Sound, probably, with the eyes closed. Let it arrive without naming it or deciding what it means."
+      "end": 176.452,
+      "text": "Let your breathing stay a little short of full. Not restricted, just unhurried. Notice that leaving room feels different from running out of it."
     },
     {
       "start": 196,
-      "end": 206.588,
-      "text": "For a little while, I will be quiet. Let thoughts pass like weather over a wide landscape. When attention wanders, return with patience."
+      "end": 204.824,
+      "text": "Now rest in a short silence. Sounds, sensations, and thoughts may come and go. Let awareness remain spacious around them."
     },
     {
       "start": 235,
-      "end": 243.313,
+      "end": 244.056,
       "text": "Still here. Still breathing. Nothing special needs to happen. This quiet awareness is already a useful way of meeting your life."
     },
     {
       "start": 257,
-      "end": 265.452,
-      "text": "Give five minutes to your senses today. Outside if you can, a window if you cannot. Look without photographing, listen without naming."
+      "end": 266.567,
+      "text": "Keep some margin back today. Leave earlier than you need to. End one thing before you are empty. Let something be under-filled on purpose."
     },
     {
       "start": 283,
-      "end": 294.006,
+      "end": 293.728,
       "text": "Return awareness to the room. Move slowly, keeping a trace of this steadiness with you. When ready, open your eyes. Thank you for practicing with Karma."
     }
   ]
